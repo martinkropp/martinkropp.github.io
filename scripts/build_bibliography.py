@@ -48,7 +48,7 @@ for r in records:
     year = clean(r.get("year", "")).strip("{} ")
     groups[year if re.fullmatch(r"\d{4}", year) else "Other"].append(r)
 
-# The introductory text stays in publications1.md; generate bibliography HTML only.
+# The introductory text stays in pages/publications.md; generate bibliography HTML only.
 lines = ['<div class="scholar-list">']
 publication_number = 0
 for year in sorted(groups, key=lambda y: int(y) if y.isdigit() else -1, reverse=True):

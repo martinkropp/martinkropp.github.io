@@ -79,6 +79,10 @@ for year in sorted(groups, key=lambda y: int(y) if y.isdigit() else -1, reverse=
         if venue:
             suffix = f', pp. {pages}' if pages else ''
             citation += f' <span class="scholar-venue">{venue}{suffix}.</span>'
+        # Show publication-status notes only; other notes hold legacy citation text.
+        note = safe(r.get("note", ""))
+        if re.search(r"\b(accepted|to appear|in press)\b", note, re.IGNORECASE):
+            citation += f' <span class="scholar-status">({note})</span>'
         publication_number += 1
         lines.append(f'<article class="scholar-entry" id="{key}">')
         lines.append(f'<span class="scholar-number" aria-label="Publication {publication_number}">{publication_number}.</span>')

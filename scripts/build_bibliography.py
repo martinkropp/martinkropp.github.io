@@ -54,7 +54,8 @@ publication_number = 0
 for year in sorted(groups, key=lambda y: int(y) if y.isdigit() else -1, reverse=True):
     lines.append(f'<h2 class="scholar-year">{safe(year)}</h2>')
     lines.append('<div class="scholar-group">')
-    for r in sorted(groups[year], key=lambda x: clean(x.get("title", "")).lower()):
+    # Within a year, keep the order in which entries appear in papers.bib.
+    for r in groups[year]:
         title = safe(r.get("title", "(Untitled publication)"))
         people = clean(r.get("author") or r.get("editor") or "")
         # Preserve bibliographic author order, using familiar full names like Craig Anslow's list.

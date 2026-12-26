@@ -26,6 +26,10 @@ Conference organisation, programme committees, professional networks and interna
 - **SWEN Conference 2003** — Co-organiser of the founding conference for SWEN, the Swiss software engineering competence network.
 - **DSS Fall 2002** — “Microsoft .NET – Konzepte, Programmierung, Erfahrungen.” Founded and first organised the Distributed Software Systems conference series at the former Fachhochschule Solothurn Nordwestschweiz (FHSO). The former Institute for Interdisciplinary Information Technology (i3t) established this semi-annual conference series in autumn 2002 to cover the development and application of distributed software systems.
 
+## Invited research seminars
+
+- **[Dagstuhl Seminar 26492](https://www.dagstuhl.de/26492)** — “Supporting Software Engineers in Lifelong Learning,” 29 November – 4 December 2026, Schloss Dagstuhl, Germany; A week of inspiring exchange and hands-on workshops with international researchers and practitioners.
+
 ## Professional memberships
 
 - **[Swiss Agile Research Network (SARN)](http://www.swissagileresearchnetwork.ch/)** — Founder and member of the management board.

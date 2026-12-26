@@ -28,7 +28,7 @@ Conference organisation, programme committees, professional networks and interna
 
 ## Invited research seminars
 
-- **[Dagstuhl Seminar 26492](https://www.dagstuhl.de/26492)** — “Supporting Software Engineers in Lifelong Learning,” 29 November – 4 December 2026, Schloss Dagstuhl, Germany; A week of inspiring exchange and hands-on workshops with international researchers and practitioners.
+- **[Dagstuhl Seminar 26492](https://www.dagstuhl.de/26492)** — “Supporting Software Engineers in Lifelong Learning,” 29 November – 4 December 2026, Schloss Dagstuhl, Germany. A week of inspiring exchange and hands-on workshops with international researchers and practitioners.
 
 ## Professional memberships
 
